@@ -35,13 +35,86 @@ Welcome to the RRT-tictoc wiki!
 </tr>
 
 
-<tr><td>TicTok 2</td>
+<tr><td>TicTok 5</td>
 <td><ul>
-<li>Añadir iconos a la topología NED</li> 
-<li>Poner trazas en el código con EV</li>
+<li>Herencia de módulos en NED</li> 
+<li>Creación de submódulos en NED</li>
 </ul></td>
 </tr>
 
+<tr><td>TicTok 6</td>
+<td><ul>
+<li>Envío de mensajes temporizados scheduleAt()</li> 
+<li>Gestión de mensajes recibidos en handleMessage()</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 7</td>
+<td><ul>
+<li>Generación de números aleatorios y manejo de parámetros</li> 
+<li>Expresiones paramétricas en C++ y omnet.ini</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 8</td>
+<td><ul>
+<li>Temporizaciones y cancelación de eventos -cancelEvent()-</li> 
+<li>Creación de bubble() en simulación gráfica</li>
+</ul></td>
+</tr>
+
+
+<tr><td>TicTok 9</td>
+<td><ul>
+<li>Envío de mensajes duplicados para simular la retransmisión. -dup()- </li> 
+<li>Creación de funciones en los módulos</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 10</td>
+<td><ul>
+<li>Construir una topología en red con NED</li> 
+<li>Crear un array de enlaces de entrada y de salida</li>
+<li>Primer ejemplo de rutado aleatorio dentro de un módulo</li>
+<li>Programación dinámica en NED</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 11</td>
+<td><ul>
+<li>Definición de tipos internos -types- en NED</li> 
+<li>Creación de un tipo channel nuevo que hereda de un canal</li>
+<li>Conexiones más simplificadas usando tipos</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 12</td>
+<td><ul>
+<li>Conexiones bidireccionales con inout en NED</li> 
+<li>Obtener tamaño de los arrays de enlace con -gateSize()- </li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 13</td>
+<td><ul>
+<li>Definición de clases derivadas de mensajes propias con los ficheros .msg</li> 
+<li>Cast dinámico de objetos usando -check_and_cast<>()- </li>
+<li>Uso de la ventana de inspección de OMNET++</li>
+<li>Función -getIndex()- para identificar el orden de un módulo en un array</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 14</td>
+<td><ul>
+<li>Construir una topología en red con NED</li> 
+<li>Crear un array de enlaces de entrada y de salida</li>
+<li>Primer ejemplo de rutado aleatorio dentro de un módulo</li>
+</ul></td>
+</tr>
+
+
+
+<li>Poner trazas en el código con EV</li>
 
 </table>
 
