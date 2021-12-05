@@ -106,11 +106,41 @@ Welcome to the RRT-tictoc wiki!
 
 <tr><td>TicTok 14</td>
 <td><ul>
-<li>Construir una topología en red con NED</li> 
-<li>Crear un array de enlaces de entrada y de salida</li>
+<li>Mostrar el número de mensajes enviados/recibidos</li> 
+<li>Uso de -getDisplayString().setTagArg()- para mostrar datos en GUI</li>
 <li>Primer ejemplo de rutado aleatorio dentro de un módulo</li>
 </ul></td>
 </tr>
+
+
+<tr><td>TicTok 15</td>
+<td><ul>
+<li>Crear estadísticas con vectores de salida -cOutVector- e histogramas -cLongHistogram-</li> 
+<li>Uso de -cOutVector.record()- para almacenar muestras de una variable en un vector</li>
+<li>Uso de -cLongHistogram.collect()- para almacenar muestras en un histograma</li>
+<li>Ficheros de salida de datos .sca .vec</li>
+</ul></td>
+</tr>
+
+<tr><td>TicTok 16</td>
+<td><ul>
+<li>Recopilar datos estadísticos con señales -emit(signal,var)-</li> 
+<li>Registrar una señal para realizar estadísticas -simsignal_t registerSignal()-</li>
+<li>Definir las señales en NED -@signal[name](type="long")- -</li>
+<li>Definir las estadisticas a recoger en NED -@statistic[name](title="Descr"; source="varname"; record=vector,stats; interpolationmode=none)- </li>
+</ul></td>
+</tr>
+
+
+
+<tr><td>TicTok 14</td>
+<td><ul>
+<li>Mostrar el número de mensajes enviados/recibidos</li> 
+<li>Uso de -getDisplayString().setTagArg()- para mostrar datos en GUI</li>
+<li>Primer ejemplo de rutado aleatorio dentro de un módulo</li>
+</ul></td>
+</tr>
+
 
 
 
