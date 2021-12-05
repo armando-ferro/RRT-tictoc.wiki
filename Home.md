@@ -126,25 +126,27 @@ Welcome to the RRT-tictoc wiki!
 <td><ul>
 <li>Recopilar datos estadísticos con señales -emit(signal,var)-</li> 
 <li>Registrar una señal para realizar estadísticas -simsignal_t registerSignal()-</li>
-<li>Definir las señales en NED -@signal[name](type="long")- -</li>
+<li>Definir las señales en NED -@signal[name](type="long")-</li>
 <li>Definir las estadisticas a recoger en NED -@statistic[name](title="Descr"; source="varname"; record=vector,stats; interpolationmode=none)- </li>
+<li>Activar y desactivar las estadísticas desde omnet.ini: +vector -histogram </li>
 </ul></td>
 </tr>
 
-
-
-<tr><td>TicTok 14</td>
+<tr><td>TicTok 17</td>
 <td><ul>
-<li>Mostrar el número de mensajes enviados/recibidos</li> 
-<li>Uso de -getDisplayString().setTagArg()- para mostrar datos en GUI</li>
-<li>Primer ejemplo de rutado aleatorio dentro de un módulo</li>
+<li>Añadir objetos (texto, gráficos o imágenes) en la simulación gráfica</li> 
+<li>Crear objetos en el NED con @figure[]</li>
+<li>Usar funciones de canvas para invocar a los objetos a representar</li>
 </ul></td>
 </tr>
 
-
-
-
-<li>Poner trazas en el código con EV</li>
+<tr><td>TicTok 18</td>
+<td><ul>
+<li>Simulaciones con topologías dinámicas parametrizadas</li> 
+<li>Programación dinámica de topología en NED con bucles for</li>
+<li>Parámetros en omnet.ini para controlar las simulaciones</li>
+</ul></td>
+</tr>
 
 </table>
 
