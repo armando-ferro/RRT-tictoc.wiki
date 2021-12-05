@@ -1,6 +1,0 @@
-Welcome to the RRT-tictoc wiki!
-
-|Versión|Aportación|
-|TicToc 1|Crear una topología con el lenguaje NED\nCrear módulos simples en C++|
-
-
